@@ -71,4 +71,5 @@ Lo script dei dati di esempio va eseguito una sola volta su un database vuoto. N
 
 Il file `query.sql` contiene query con parametri (ad esempio `?1`), collegati dal programma ai valori inseriti dall'utente. Non deve essere eseguito in blocco.
 
-Il video dimostrativo deve mostrare l'avvio, l'uso dei menu, un inserimento e la generazione di almeno un report. Non caricare su GitHub il file locale `spese.db` o il programma compilato.
+Il video dimostrativo mostra l'avvio del programma, l'inserimento di una categoria e di una spesa, la definizione del budget mensile e la visualizzazione dei report.
+
